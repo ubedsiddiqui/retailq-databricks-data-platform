@@ -2,7 +2,7 @@
 
 RetailQ is an end-to-end data platform built on Databricks. It ingests retail data from three different sources (PostgreSQL, Salesforce and files in Blob Storage), cleans it with data quality rules, models it with the Medallion Architecture, defines business metrics in a governed semantic layer, and serves it through a Databricks dashboard and a Genie space for natural-language analytics.
 
-<img width="1280" height="1580" alt="architecture_diagram" src="https://github.com/user-attachments/assets/8e5cf8e4-cfd6-4980-8cf3-4cfbfaa44d0d" />
+<img width="1536" height="1024" alt="RetailQ_Data_Platform_Architecture_" src="https://github.com/user-attachments/assets/cf9d7ad9-eaa6-4311-a0e5-155c87c94308" />
 
 
 ## Data Sources
